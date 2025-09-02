@@ -1,0 +1,34 @@
+#surefire
+#Sat May 10 16:16:31 EET 2025
+testClassesDirectory=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1\\target\\test-classes
+classPathUrl.4=C\:\\Users\\masr\\.m2\\repository\\org\\apache\\derby\\derbyclient\\10.14.2.0\\derbyclient-10.14.2.0.jar
+forkMode=once
+classPathUrl.3=C\:\\Users\\masr\\.m2\\repository\\org\\apache\\derby\\derby\\10.14.2.0\\derby-10.14.2.0.jar
+classPathUrl.2=C\:\\Users\\masr\\.m2\\repository\\org\\netbeans\\external\\AbsoluteLayout\\RELEASE250\\AbsoluteLayout-RELEASE250.jar
+useManifestOnlyJar=true
+classPathUrl.1=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1\\target\\classes
+reportsDirectory=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1\\target\\surefire-reports
+classPathUrl.0=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1\\target\\test-classes
+providerConfiguration=org.apache.maven.surefire.junit4.JUnit4Provider
+testSuiteDefinitionTestSourceDirectory=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1\\src\\test\\java
+requestedTest=com.mycompany.mavenproject1.NewJFrameTest
+surefireClassPathUrl.1=C\:\\Users\\masr\\.m2\\repository\\org\\apache\\maven\\surefire\\surefire-api\\2.10\\surefire-api-2.10.jar
+surefireClassPathUrl.0=C\:\\Users\\masr\\.m2\\repository\\org\\apache\\maven\\surefire\\surefire-junit4\\2.10\\surefire-junit4-2.10.jar
+runOrder=filesystem
+useSystemClassLoader=true
+isTrimStackTrace=true
+classPathUrl.15=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\platform\\junit-platform-engine\\1.10.0\\junit-platform-engine-1.10.0.jar
+enableAssertions=true
+classPathUrl.14=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter-engine\\5.10.0\\junit-jupiter-engine-5.10.0.jar
+failIfNoTests=true
+classPathUrl.13=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter-params\\5.10.0\\junit-jupiter-params-5.10.0.jar
+includes0=**/com/mycompany/mavenproject1/NewJFrameTest.java
+classPathUrl.12=C\:\\Users\\masr\\.m2\\repository\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar
+classPathUrl.11=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\platform\\junit-platform-commons\\1.10.0\\junit-platform-commons-1.10.0.jar
+classPathUrl.10=C\:\\Users\\masr\\.m2\\repository\\org\\opentest4j\\opentest4j\\1.3.0\\opentest4j-1.3.0.jar
+classPathUrl.9=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.0\\junit-jupiter-api-5.10.0.jar
+classPathUrl.8=C\:\\Users\\masr\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter\\5.10.0\\junit-jupiter-5.10.0.jar
+classPathUrl.7=C\:\\Users\\masr\\.m2\\repository\\org\\hamcrest\\hamcrest-core\\1.3\\hamcrest-core-1.3.jar
+childDelegation=false
+classPathUrl.6=C\:\\Users\\masr\\.m2\\repository\\junit\\junit\\4.12\\junit-4.12.jar
+classPathUrl.5=C\:\\Users\\masr\\.m2\\repository\\org\\apache\\derby\\derbytools\\10.14.2.0\\derbytools-10.14.2.0.jar

@@ -1,0 +1,8 @@
+#surefire
+#Sat May 10 21:33:13 EET 2025
+maven.ext.class.path=C\:\\Program Files\\NetBeans 8.2\\java\\maven-nblib\\netbeans-eventspy.jar
+user.dir=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1
+file.encoding=UTF-8
+localRepository=C\:\\Users\\masr\\.m2\\repository
+basedir=D\:\\Advanced Software\\Advanced Software\\NetBeansProjects11\\NetBeansProjects\\mavenproject1
+test=com.mycompany.mavenproject1.NewJFrameTest
